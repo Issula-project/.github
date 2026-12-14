@@ -7,7 +7,7 @@ Create a functional solution (webApp/Desktop-App...) that enables users to trans
 | Developer | Role |
 | ----------- | ----------- |
 | Topi Setälä | Desktop Application (solution) |
-| Praful Sharma | info |
+| Praful Sharma | AI Agent Developer |
 | Bijay Satyal | info |
 | Davin Pihlajasaari | ASR Transcription |
 
